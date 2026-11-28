@@ -10,6 +10,8 @@ The public site is designed to convert a real manufacturer problem into a define
 - `assets/` — responsive visual system and browser interactions.
 - `resources/` — original disclosure, triage, notification-preparation and monthly evidence templates.
 - `tools/sbom_triage.py` — local CycloneDX JSON to OSV candidate-finding utility with CISA KEV cross-reference.
+- `engine/cra_casework.py` — local Article 14 case-pack generator with timezone-aware 24/72-hour milestones, event-specific final-report triggers, reviewer gates, evidence register and integrity hash.
+- `tests/test_cra_casework.py` — deadline and case-pack tests.
 - `tests/` — unit tests for SBOM parsing.
 - `docs/` — commercial offer, launch checklist and operating boundaries.
 
@@ -20,6 +22,8 @@ Python 3.10+; no third-party dependencies.
 ```bash
 python -m unittest discover -s tests -v
 python tools/sbom_triage.py path/to/bom.json --output triage-results.json
+python -m unittest tests.test_cra_casework -v
+python engine/cra_casework.py examples/demo-case.json --output demo-case-pack.json
 ```
 
 The tool queries OSV using component identifiers and versions, then cross-references returned vulnerability IDs against CISA's Known Exploited Vulnerabilities catalogue. It writes a JSON evidence file.
@@ -32,7 +36,7 @@ The site is static and can be hosted on GitHub Pages, Cloudflare Pages or anothe
 
 ## Commercial readiness
 
-The site presents a proposed €2,400 readiness engagement and managed-service pricing hypotheses. They are not validated market prices or evidence of current customers.
+The site presents a proposed €2,400 readiness engagement and managed-service pricing hypotheses. They are not validated market prices or evidence of current customers. See `docs/BUYER-OUTCOME-AND-PRICING.md` for the target buyer, acceptance criteria, additional customer benefits, unit economics and validation gates.
 
 Do not represent managed monitoring as operational until a qualified product-security lead, authorized contracting entity, service hours, escalation coverage, legal terms, data-processing arrangements and insurance have been established. This repository does not provide 24/7 coverage, an ENISA submission integration, a customer portal or a guarantee that statutory deadlines will never be missed. See [Operating Boundaries](docs/OPERATING-BOUNDARIES.md) and [Launch Checklist](docs/LAUNCH-CHECKLIST.md).
 
