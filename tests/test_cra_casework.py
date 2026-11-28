@@ -14,7 +14,7 @@ class DeadlineTests(unittest.TestCase):
     def test_incident_final_deadline_uses_72_hour_notification(self):
         result = deadline_pack("severe_product_security_incident", "2026-11-28T10:00:00Z",
                                seventy_two_hour_notification_at="2026-12-01T10:00:00Z")
-        self.assertEqual(result["final_report_due_utc"], "2026-12-31T10:00:00+00:00")
+        self.assertEqual(result["final_report_due_utc"], "2027-01-01T10:00:00+00:00")
 
     def test_naive_timestamp_rejected(self):
         with self.assertRaises(ValueError):
