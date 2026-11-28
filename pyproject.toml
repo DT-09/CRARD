@@ -1,0 +1,9 @@
+[project]
+name = "cra-reporting-desk-tools"
+version = "0.1.0"
+description = "Local-first SBOM vulnerability triage preparation utilities"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

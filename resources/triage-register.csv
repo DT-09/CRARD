@@ -1,0 +1,2 @@
+case_id,received_utc,product,component,version,vulnerability_id,source_url,match_confidence,affected_range,reachability,exploit_evidence,product_impact,decision,rationale,reviewer,approval_utc,next_action,status
+EXAMPLE-001,2026-11-28T09:00:00Z,Example Gateway,example-lib,1.2.0,CVE-YYYY-NNNN,https://example.invalid/advisory,unverified,unknown,unknown,not_established,unknown,pending,"Illustrative row only; replace with verified evidence",,,"Confirm component identity and affected version range",open
