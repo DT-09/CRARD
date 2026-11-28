@@ -9,6 +9,7 @@ Python 3.10+, standard library only.
 from __future__ import annotations
 
 import argparse
+import calendar
 import hashlib
 import json
 from datetime import datetime, timedelta, timezone
@@ -32,6 +33,14 @@ def parse_time(value: str) -> datetime:
     return parsed.astimezone(timezone.utc)
 
 
+def add_calendar_month(value: datetime) -> datetime:
+    """Add one calendar month, clamping to the last valid day when needed."""
+    year = value.year + (1 if value.month == 12 else 0)
+    month = 1 if value.month == 12 else value.month + 1
+    day = min(value.day, calendar.monthrange(year, month)[1])
+    return value.replace(year=year, month=month, day=day)
+
+
 def deadline_pack(event_type: str, awareness_at: str, corrective_measure_at: str | None = None,
                   seventy_two_hour_notification_at: str | None = None) -> dict[str, str | None]:
     """Calculate Article 14 milestones from the relevant awareness/notification events."""
@@ -44,7 +53,7 @@ def deadline_pack(event_type: str, awareness_at: str, corrective_measure_at: str
     if event_type == "actively_exploited_vulnerability" and corrective_measure_at:
         final = (parse_time(corrective_measure_at) + timedelta(days=14)).isoformat()
     elif event_type == "severe_product_security_incident" and seventy_two_hour_notification_at:
-        final = (parse_time(seventy_two_hour_notification_at) + timedelta(days=30)).isoformat()
+        final = add_calendar_month(parse_time(seventy_two_hour_notification_at)).isoformat()
     return {
         "awareness_at_utc": awareness.isoformat(),
         "early_warning_due_utc": early.isoformat(),
