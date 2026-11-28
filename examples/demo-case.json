@@ -1,0 +1,22 @@
+{
+  "case_id": "CRARD-DEMO-001",
+  "manufacturer": "Example Devices GmbH",
+  "product": "Example Industrial Gateway",
+  "event_type": "actively_exploited_vulnerability",
+  "awareness_at": "2026-11-28T10:00:00Z",
+  "decision": "REVIEW_REQUIRED",
+  "summary": "Synthetic training scenario. No real vulnerability or customer is represented.",
+  "affected_versions": ["2.4.x"],
+  "known_exploitation_evidence": "Synthetic exercise prompt only; independently verify all evidence in a real engagement.",
+  "product_impact_assessment": "Not assessed. Qualified human review required.",
+  "mitigations": ["Exercise placeholder: identify and validate mitigations."],
+  "customer_communications": [],
+  "evidence": [
+    {
+      "description": "Synthetic vendor advisory supplied for tabletop exercise",
+      "reference": "DEMO-ADVISORY-001",
+      "collected_at": "2026-11-28T10:15:00Z",
+      "owner": "Exercise facilitator"
+    }
+  ]
+}
