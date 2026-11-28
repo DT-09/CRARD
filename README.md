@@ -22,7 +22,7 @@ Python 3.10+; no third-party dependencies.
 ```bash
 python -m unittest discover -s tests -v
 python tools/sbom_triage.py path/to/bom.json --output triage-results.json
-python -m unittest tests.test_cra_casework -v
+python -m unittest discover -s tests -p 'test_cra_casework.py' -v
 python engine/cra_casework.py examples/demo-case.json --output demo-case-pack.json
 ```
 
