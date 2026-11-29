@@ -10,7 +10,7 @@ The public site is designed to convert a real manufacturer problem into a define
 - `assets/` — responsive visual system and browser interactions.
 - `resources/` — original disclosure, triage, notification-preparation and monthly evidence templates.
 - `tools/sbom_triage.py` — local CycloneDX JSON to OSV candidate-finding utility with CISA KEV cross-reference.
-- `engine/cra_casework.py` — local Article 14 case-pack generator with timezone-aware 24/72-hour milestones, event-specific final-report triggers, reviewer gates, evidence register and integrity hash.
+- `engine/cra_casework.py` — local Article 14 case-pack generator with timezone-aware 24/72-hour milestones, event-specific final-report triggers, reviewer gates, evidence register and integrity hash.\n- `engine/casepack_verify.py` — independent verifier that detects changes to a generated case pack or its evidence register after creation.
 - `tests/test_cra_casework.py` — deadline and case-pack tests.
 - `tests/` — unit tests for SBOM parsing.
 - `docs/` — commercial offer, launch checklist and operating boundaries.
@@ -23,7 +23,7 @@ Python 3.10+; no third-party dependencies.
 python -m unittest discover -s tests -v
 python tools/sbom_triage.py path/to/bom.json --output triage-results.json
 python -m unittest discover -s tests -p 'test_cra_casework.py' -v
-python engine/cra_casework.py examples/demo-case.json --output demo-case-pack.json
+python engine/cra_casework.py examples/demo-case.json --output demo-case-pack.json\npython engine/casepack_verify.py demo-case-pack.json
 ```
 
 The tool queries OSV using component identifiers and versions, then cross-references returned vulnerability IDs against CISA's Known Exploited Vulnerabilities catalogue. It writes a JSON evidence file.
