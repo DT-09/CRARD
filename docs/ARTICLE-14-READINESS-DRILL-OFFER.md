@@ -17,7 +17,7 @@ This is not a generic CRA gap assessment, a vulnerability scanner, legal advice,
 
 ## Fixed-scope pilot
 
-**Proposed pilot fee: €1,900 fixed.** This is a price hypothesis, not a validated market price or evidence of customer demand. Quote only after confirming scope, buyer authority and delivery capacity.
+**Proposed pilot fee: €2,400 fixed.** This is a price hypothesis, not a validated market price or evidence of customer demand. Quote only after confirming scope, buyer authority and delivery capacity.
 
 **Included**
 1. One 60-minute discovery and workflow-mapping session.
@@ -37,7 +37,7 @@ This is not a generic CRA gap assessment, a vulnerability scanner, legal advice,
 - The report distinguishes verified facts, customer assertions, assumptions and open questions.
 - No legal reportability conclusion is made by CRARD.
 
-**Delivery cap:** 12 hours total across preparation, sessions, analysis, artifact production, readout and administration. Any additional work requires written approval and a separately agreed fee. At €1,900 collected for 12 hours, gross revenue is €158.33/hour before payment fees, taxes, insurance, contractor costs and overhead. If delivery exceeds 19 hours, gross revenue falls below €100/hour.
+**Delivery cap:** 12 hours total across preparation, sessions, analysis, artifact production, readout and administration. Any additional work requires written approval and a separately agreed fee. At €2,400 collected for 12 hours, gross revenue is €200/hour before payment fees, taxes, insurance, contractor costs and overhead. If delivery exceeds 24 hours, gross revenue falls below €100/hour.
 
 ## What the buyer must provide
 
