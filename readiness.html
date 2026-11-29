@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, private operational readiness check for manufacturers preparing their EU Cyber Resilience Act Article 14 reporting workflow.">
+<meta name="theme-color" content="#101411"><title>Article 14 Readiness Check — CRA Reporting Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.readiness-wrap{width:min(900px,calc(100% - 40px));margin:0 auto;padding:65px 0 90px}
+.readiness-head{max-width:720px;margin-bottom:35px}.readiness-head h1{font:500 clamp(38px,5vw,58px)/1.08 var(--serif);letter-spacing:-.03em;margin:0 0 18px}.readiness-head h1 em{color:#758267}.readiness-head p:not(.eyebrow){color:#667064;line-height:1.8;font-size:14px}
+.assessment{background:#f8f7f1;border:1px solid #cbd0c3;padding:clamp(20px,4vw,34px)}
+.assess-top{display:flex;justify-content:space-between;gap:15px;font:9px var(--mono);letter-spacing:.1em;color:#778071}
+.assess-track{height:3px;background:#e1e3d9;margin:16px 0 30px}.assess-track i{display:block;height:3px;width:0;background:#7c896c;transition:width .2s}
+.assess-q{font:26px/1.25 var(--serif);font-weight:500;margin:0 0 9px}.assess-help{font-size:12px;color:#697367;line-height:1.7;margin:0 0 22px}
+.assess-options{display:grid;gap:9px}.assess-options button{background:transparent;border:1px solid #d5d9ce;text-align:left;padding:15px 16px;font:12px var(--sans);color:#354034;cursor:pointer}.assess-options button:hover{border-color:#758267;background:#eff1e8}
+.assess-foot{border-top:1px solid #d5d6cc;margin-top:26px;padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:15px;font:9px var(--mono);color:#798273}.assess-foot button{border:0;background:none;color:#56634e;cursor:pointer;font:11px var(--mono)}.assess-foot button:disabled{opacity:.3;cursor:default}
+.report h2{font:500 32px var(--serif);margin:8px 0}.report p{font-size:13px;line-height:1.8;color:#5f695d}.report-meta{font:9px var(--mono);letter-spacing:.1em;color:#798273}.report-score{font:500 22px var(--serif);margin:18px 0;padding:17px;background:#e8eadf}.report-list{padding-left:20px;color:#566153;font-size:12px;line-height:1.9}.report-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.report-actions button,.report-actions a{display:inline-flex;padding:14px 17px;border:1px solid #aeb5a4;background:#28342a;color:#f4f3ec;font:10px var(--mono);cursor:pointer}.report-disclaimer{border-top:1px solid #d5d6cc;padding-top:15px;font-size:10px!important;color:#798273!important}
+@media print{.topline,.nav,footer,.readiness-head,.assess-top,.assess-track,.assess-foot,.report-actions{display:none!important}.readiness-wrap{width:100%;padding:0}.assessment{border:0;padding:0}.report{display:block!important}.report-score{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="topline"><span>PRODUCT SECURITY OPERATIONS</span><span>EU CYBER RESILIENCE ACT · ARTICLE 14</span></div>
+<header class="nav wrap"><a class="brand" href="index.html"><span class="mark">CR</span><span>CRA <b>REPORTING DESK</b></span></a><nav><a href="index.html#service">The desk</a><a href="index.html#pricing">Engagement</a><a class="nav-cta" href="index.html#contact">Discuss a readiness drill ↗</a></nav></header>
+<main class="readiness-wrap">
+<div class="readiness-head"><p class="eyebrow">FREE OPERATIONAL SELF-CHECK · 6 QUESTIONS</p><h1>Can your team respond<br><em>inside the Article 14 clock?</em></h1><p>Check whether your product-security process can identify, assess, escalate and prepare the information needed for a manufacturer notification. Your answers stay in this browser. No company name, SBOM or vulnerability data is requested.</p></div>
+<section class="assessment" aria-live="polite">
+<div class="assess-top"><span>ARTICLE 14 WORKFLOW CHECK</span><span id="assess-step">QUESTION 1 OF 6</span></div>
+<div class="assess-track"><i id="assess-progress"></i></div>
+<div id="assess-body"></div>
+<div class="assess-foot"><button id="assess-back" disabled>← Back</button><span>ABOUT 3 MINUTES · NO DATA UPLOADED</span></div>
+</section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="index.html"><span class="mark">CR</span><span>CRA <b>REPORTING DESK</b></span></a><span>Independent operational support · Not a regulator, certifier or law firm.</span><span>© <span id="year"></span> CRA Reporting Desk</span></div><div class="wrap legal">This self-check is an operational orientation tool, not legal advice, a compliance assessment or a reportability decision. Verify current law and official ENISA guidance.</div></footer>
+<script src="assets/readiness.js"></script>
+</body></html>
