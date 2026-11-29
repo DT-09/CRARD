@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Illustrative CRA Reporting Desk SBOM exposure review sample.">
+<title>Illustrative Review | CRA Reporting Desk</title>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.sample-wrap{max-width:1040px;margin:64px auto;padding:0 24px}.sample-head{border-bottom:1px solid #343a35;padding-bottom:28px;margin-bottom:28px}.sample-label{font:11px 'DM Mono',monospace;letter-spacing:.13em;color:#b7a37c}.sample-title{font:clamp(34px,5vw,58px) 'Playfair Display',serif;margin:14px 0}.sample-note{border:1px solid #8a7650;background:#1b201b;padding:16px 18px;margin:24px 0;color:#e8dfce}.sample-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.sample-stat{background:#1b201b;padding:18px;border:1px solid #343a35}.sample-stat b{display:block;font:26px 'DM Sans',sans-serif}.sample-stat span{font:11px 'DM Mono',monospace;color:#aaa;letter-spacing:.08em}.sample-section{margin:34px 0}.sample-section h2{font:25px 'Playfair Display',serif}.sample-table{width:100%;border-collapse:collapse;font-size:14px}.sample-table th,.sample-table td{padding:12px;border-bottom:1px solid #343a35;text-align:left;vertical-align:top}.sample-table th{font:11px 'DM Mono',monospace;color:#b7a37c}.sample-tag{display:inline-block;border:1px solid #71654f;padding:3px 7px;font:10px 'DM Mono',monospace}.sample-footer{border-top:1px solid #343a35;padding-top:22px;color:#aaa;font-size:12px}
+@media(max-width:680px){.sample-grid{grid-template-columns:1fr}.sample-table{font-size:12px}.sample-table th,.sample-table td{padding:8px}}
+</style>
+</head>
+<body>
+<div class="topline"><span>PRODUCT SECURITY OPERATIONS</span><span>ILLUSTRATIVE OUTPUT · NOT CUSTOMER WORK</span></div>
+<header class="nav wrap"><a class="brand" href="index.html"><span class="mark">CR</span><span>CRA <b>REPORTING DESK</b></span></a><nav><a href="index.html#service">The desk</a><a href="index.html#pricing">Hourly review</a><a class="nav-cta" href="index.html#contact">Request a scoped review ↗</a></nav></header>
+<main class="sample-wrap">
+<div class="sample-head"><p class="sample-label">SAMPLE DELIVERABLE / SBOM EXPOSURE REVIEW</p><h1 class="sample-title">Component exposure<br><em>triage memo</em></h1><p>Illustrative format for one product SBOM. This example uses fictional product and finding data; it is not a real scan, customer assessment, or claim of detected vulnerabilities.</p></div>
+<div class="sample-note"><strong>IMPORTANT — DEMONSTRATION ONLY</strong><br>No actual customer SBOM was processed. No vulnerability was confirmed. The purpose is to show how findings, evidence quality, uncertainty and next actions would be recorded.</div>
+<div class="sample-grid">
+<div class="sample-stat"><b>1</b><span>PRODUCT FAMILY IN SCOPE</span></div>
+<div class="sample-stat"><b>3</b><span>ILLUSTRATIVE COMPONENT ROWS</span></div>
+<div class="sample-stat"><b>0</b><span>CONFIRMED FINDINGS IN THIS FICTIONAL EXAMPLE</span></div>
+</div>
+<section class="sample-section"><h2>1. Scope and input quality</h2><table class="sample-table"><tbody>
+<tr><th>Customer</th><td>Example Controls GmbH (fictional)</td></tr>
+<tr><th>Product</th><td>EC-100 connected controller (fictional)</td></tr>
+<tr><th>Input</th><td>Customer-supplied CycloneDX SBOM (illustrative)</td></tr>
+<tr><th>Review window</th><td>Example timestamp: 29 November 2026, 12:00 UTC</td></tr>
+<tr><th>Limitations</th><td>SBOM completeness, binary-to-SBOM correspondence, backported fixes and product reachability require customer evidence and qualified review.</td></tr>
+</tbody></table></section>
+<section class="sample-section"><h2>2. Example triage register</h2><table class="sample-table"><thead><tr><th>Component</th><th>Version evidence</th><th>Screening result</th><th>Disposition</th></tr></thead><tbody>
+<tr><td>lib-example-a</td><td>1.4.2 (fictional)</td><td>Candidate advisory match</td><td><span class="sample-tag">UNRESOLVED</span><br>Exact version range and vendor backport status need verification.</td></tr>
+<tr><td>kernel-example-b</td><td>6.1.x (fictional)</td><td>No conclusion from name-only match</td><td><span class="sample-tag">NEEDS CONTEXT</span><br>Vendor build, configuration and affected product variants are missing.</td></tr>
+<tr><td>crypto-example-c</td><td>3.0.0 (fictional)</td><td>No candidate match in this mock dataset</td><td><span class="sample-tag">NOT A FINDING</span><br>This does not establish absence of vulnerabilities.</td></tr>
+</tbody></table></section>
+<section class="sample-section"><h2>3. Evidence standard</h2><p>Each real finding would include the source advisory, identifier, affected-version range, date checked, matching method, vendor advisory or patch evidence, and reviewer notes. A component-name match alone is not proof that a product is affected.</p></section>
+<section class="sample-section"><h2>4. What this review does not decide</h2><ul><li>Whether an issue is actively exploited in the customer's product.</li><li>Whether an event meets the legal threshold for an Article 14 notification.</li><li>Whether a notification deadline has started.</li><li>Whether a manufacturer should submit a notification or what legal position it should take.</li></ul><p>Those decisions remain with the manufacturer and its qualified technical and legal advisers.</p></section>
+<section class="sample-section"><h2>5. Example next-action register</h2><table class="sample-table"><thead><tr><th>Action</th><th>Owner</th><th>Priority</th></tr></thead><tbody>
+<tr><td>Provide vendor build identifiers and product-version mapping.</td><td>Manufacturer engineering</td><td>High</td></tr>
+<tr><td>Verify candidate advisory ranges and patch/backport status.</td><td>Qualified product-security reviewer</td><td>High</td></tr>
+<tr><td>Record product applicability rationale and unresolved assumptions.</td><td>Manufacturer product owner</td><td>High</td></tr>
+</tbody></table></section>
+<div class="sample-footer">CRA Reporting Desk · Independent operational support. This sample is illustrative, not legal advice, a compliance opinion, a security certification, a live vulnerability scan or evidence of prior customer delivery. <a href="index.html#pricing">Review the service scope ↗</a></div>
+</main></body></html>
