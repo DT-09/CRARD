@@ -15,6 +15,10 @@ The public site is designed to convert a real manufacturer problem into a define
 - `tests/` — unit tests for SBOM parsing.
 - `docs/` — commercial offer, launch checklist, operating boundaries and a source-linked competitive landscape with published price benchmarks.
 
+## Current pilot offer
+
+See [Article 14 Reporting Readiness Drill](docs/ARTICLE-14-READINESS-DRILL-OFFER.md) for the fixed-scope pilot specification, deliverables, acceptance criteria, delivery-hour cap, buyer qualification rules and mandatory delivery gates. The €1,900 fee is a hypothesis, not validated demand. Do not accept paid work until the qualified-reviewer, authorized-contracting, legal and data-handling gates are satisfied.
+
 ## Run the local triage utility
 
 Python 3.10+; no third-party dependencies.
