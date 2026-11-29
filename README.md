@@ -13,7 +13,7 @@ The public site is designed to convert a real manufacturer problem into a define
 - `engine/cra_casework.py` — local Article 14 case-pack generator with timezone-aware 24/72-hour milestones, event-specific final-report triggers, reviewer gates, evidence register and integrity hash.\n- `engine/casepack_verify.py` — independent verifier that detects changes to a generated case pack or its evidence register after creation.
 - `tests/test_cra_casework.py` — deadline and case-pack tests.
 - `tests/` — unit tests for SBOM parsing.
-- `docs/` — commercial offer, launch checklist and operating boundaries.
+- `docs/` — commercial offer, launch checklist, operating boundaries and a source-linked competitive landscape with published price benchmarks.
 
 ## Run the local triage utility
 
@@ -36,7 +36,7 @@ The site is static and can be hosted on GitHub Pages, Cloudflare Pages or anothe
 
 ## Commercial readiness
 
-The site presents a proposed €2,400 readiness engagement and managed-service pricing hypotheses. They are not validated market prices or evidence of current customers. See `docs/BUYER-OUTCOME-AND-PRICING.md` for the target buyer, acceptance criteria, additional customer benefits, unit economics and validation gates.
+The site presents a proposed €2,400 readiness engagement and managed-service pricing hypotheses. They are not validated market prices or evidence of current customers. See `docs/BUYER-OUTCOME-AND-PRICING.md` for the target buyer, acceptance criteria, additional customer benefits, unit economics and validation gates. See `docs/COMPETITIVE-LANDSCAPE.md` for published competitor offers, pricing evidence and the recommended Article 14 readiness-drill wedge.
 
 Do not represent managed monitoring as operational until a qualified product-security lead, authorized contracting entity, service hours, escalation coverage, legal terms, data-processing arrangements and insurance have been established. This repository does not provide 24/7 coverage, an ENISA submission integration, a customer portal or a guarantee that statutory deadlines will never be missed. See [Operating Boundaries](docs/OPERATING-BOUNDARIES.md) and [Launch Checklist](docs/LAUNCH-CHECKLIST.md).
 
