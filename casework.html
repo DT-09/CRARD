@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Build a local Article 14 incident case pack with deadline milestones, reviewer controls and an evidence register. No data leaves your browser.">
+<meta name="theme-color" content="#101411">
+<title>Article 14 Casepack Builder — CRA Reporting Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.app-wrap{width:min(1080px,calc(100% - 48px));margin:0 auto;padding:58px 0 90px}.app-head{max-width:720px;margin-bottom:34px}.app-head h1{font:500 clamp(38px,5vw,58px)/1.08 var(--serif);letter-spacing:-.03em;margin:0 0 18px}.app-head h1 em{color:#758267}.app-head p:not(.eyebrow){color:#667064;line-height:1.8;font-size:14px}.app-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}.app-panel{background:#f8f7f1;border:1px solid #cbd0c3;padding:clamp(20px,3vw,30px)}.app-panel h2{font:500 25px var(--serif);margin:0 0 20px}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:7px;margin-bottom:15px}.field.full{grid-column:1/-1}.field label,.field-label{font:9px var(--mono);letter-spacing:.08em;color:#707b6c}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #d2d7ca;background:#fffefa;color:#263329;font:12px var(--sans);border-radius:0}.field textarea{min-height:82px;resize:vertical}.field small{font-size:10px;color:#81897e;line-height:1.5}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #a8b396;outline-offset:1px}.app-kicker{font:9px var(--mono);letter-spacing:.12em;color:#78846b;margin:25px 0 13px}.evidence-item{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-bottom:9px}.evidence-item input{min-width:0;padding:10px;border:1px solid #d2d7ca;background:#fffefa;font:11px var(--sans)}.remove{border:1px solid #d2d7ca;background:transparent;padding:0 10px;color:#687365;cursor:pointer}.secondary-action{border:1px solid #9da893;background:transparent;padding:11px 14px;color:#3f4b3d;font:10px var(--mono);cursor:pointer}.primary-action{border:1px solid #28342a;background:#28342a;color:#f4f3ec;padding:14px 17px;font:10px var(--mono);cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.notice{border-left:3px solid #9ba887;padding:12px 14px;background:#eff0e8;color:#65705f;font-size:11px;line-height:1.65;margin:18px 0}.output{position:sticky;top:20px;background:#172019;color:#eef0e8;padding:25px}.output h2{font:500 24px var(--serif);margin:0 0 12px}.output p{font-size:11px;color:#b8c0b2;line-height:1.7}.output-empty{border:1px dashed #52604f;padding:25px;text-align:center;color:#aab2a5;font-size:11px;line-height:1.7}.output-result{display:none}.output-result h3{font:500 19px var(--serif);margin:20px 0 8px}.metric{padding:12px 0;border-top:1px solid #39443a;display:flex;justify-content:space-between;gap:15px;font-size:11px}.metric b{font:10px var(--mono);color:#d0d9b6}.hash{font:9px var(--mono);overflow-wrap:anywhere;color:#c5d19f;line-height:1.7}.output .primary-action{background:#c5d19f;color:#172019;border-color:#c5d19f}.output .secondary-action{border-color:#687663;color:#e7ece1}.output-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.status{min-height:18px;font-size:10px!important;color:#c5d19f!important}.footer{border-top:1px solid #d5d6cc;padding-top:20px}.back-link{font:10px var(--mono);color:#66715f;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:800px){.app-grid{grid-template-columns:1fr}.output{position:static}.field-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.field-grid{grid-template-columns:1fr}.evidence-item{grid-template-columns:1fr 1fr}.evidence-item .remove{grid-column:1/-1;padding:8px}}
+@media print{.topline,.nav,.app-head,.app-panel,.output-links,.footer{display:none!important}.app-wrap{width:100%;padding:0}.app-grid{display:block}.output{position:static;background:white;color:#111;border:0;padding:0}.output p,.metric,.hash{color:#333}.output-empty{display:none!important}.output-result{display:block!important}}
+</style>
+</head>
+<body>
+<div class="topline"><span>PRODUCT SECURITY OPERATIONS</span><span>LOCAL-FIRST CASEWORK</span></div>
+<header class="nav wrap"><a class="brand" href="index.html"><span class="mark">CR</span><span>CRA <b>REPORTING DESK</b></span></a><nav><a href="index.html#service">The desk</a><a href="readiness.html">Readiness check</a><a class="nav-cta" href="index.html#contact">Discuss an engagement ↗</a></nav></header>
+<main class="app-wrap">
+<div class="app-head"><p class="eyebrow">FREE LOCAL TOOL · ARTICLE 14 CASEWORK</p><h1>Build an incident record.<br><em>Keep the evidence together.</em></h1><p>Create a structured working case pack with milestone calculations, reviewer accountability, an evidence register and an integrity hash. Everything runs in this browser. No case data is uploaded or saved by this page.</p><a class="back-link" href="index.html">← CRA Reporting Desk</a></div>
+<div class="app-grid">
+<form id="case-form" class="app-panel">
+<h2>Case details</h2>
+<div class="field-grid">
+<div class="field"><label for="case-id">CASE REFERENCE *</label><input id="case-id" required maxlength="80" placeholder="e.g. PS-2026-014"></div>
+<div class="field"><label for="manufacturer">MANUFACTURER *</label><input id="manufacturer" required maxlength="160" placeholder="Legal entity name"></div>
+<div class="field"><label for="product">PRODUCT / PRODUCT FAMILY *</label><input id="product" required maxlength="160" placeholder="Product and version family"></div>
+<div class="field"><label for="event-type">EVENT TYPE *</label><select id="event-type"><option value="actively_exploited_vulnerability">Actively exploited vulnerability</option><option value="severe_product_security_incident">Severe product-security incident</option></select></div>
+<div class="field"><label for="awareness">AWARENESS TIMESTAMP *</label><input id="awareness" type="datetime-local" required><small>Use the time the manufacturer became aware. Local time is converted to UTC in the case pack.</small></div>
+<div class="field"><label for="decision">CURRENT REVIEW STATE *</label><select id="decision"><option value="UNASSESSED">Unassessed</option><option value="REVIEW_REQUIRED">Review required</option><option value="ESCALATED">Escalated</option><option value="REPORTABLE_BY_APPROVED_REVIEW">Reportable — approved reviewer</option><option value="NOT_REPORTABLE_BY_APPROVED_REVIEW">Not reportable — approved reviewer</option></select></div>
+<div class="field full" id="corrective-wrap"><label for="corrective">CORRECTIVE / MITIGATING MEASURE AVAILABLE AT</label><input id="corrective" type="datetime-local"><small>Used for the 14-day final-report milestone for actively exploited vulnerabilities. Leave blank until the trigger occurs.</small></div>
+<div class="field full" id="notification-wrap" hidden><label for="notification">72-HOUR INCIDENT NOTIFICATION SUBMITTED AT</label><input id="notification" type="datetime-local"><small>Used to calculate one calendar month for the severe-incident final report.</small></div>
+<div class="field"><label for="reviewer">APPROVED REVIEWER</label><input id="reviewer" maxlength="160" placeholder="Name / role"></div>
+<div class="field"><label for="reviewed-at">REVIEW COMPLETED AT</label><input id="reviewed-at" type="datetime-local"></div>
+<div class="field full"><label for="summary">CASE SUMMARY</label><textarea id="summary" maxlength="2000" placeholder="Separate confirmed facts from assumptions and open questions."></textarea></div>
+</div>
+<div class="app-kicker">EVIDENCE REGISTER</div>
+<div id="evidence-list"></div>
+<button type="button" class="secondary-action" id="add-evidence">+ Add evidence item</button>
+<div class="notice">A database match is not proof of product impact or legal reportability. A qualified reviewer must assess the facts. The manufacturer retains responsibility for all statutory decisions and submissions.</div>
+<div class="actions"><button class="primary-action" type="submit">Generate case pack ↗</button><button class="secondary-action" type="reset">Clear form</button></div>
+</form>
+<aside class="output">
+<h2>Case pack output</h2><p>Complete the required fields to generate a structured JSON record. The file is created locally and includes a SHA-256 integrity digest.</p>
+<div class="output-empty" id="empty-state">No case pack generated.<br><br>Your information stays in this browser until you download it.</div>
+<div class="output-result" id="result">
+<div class="metric"><span>CASE</span><b id="out-case">—</b></div>
+<div class="metric"><span>24-HOUR EARLY WARNING</span><b id="out-24">—</b></div>
+<div class="metric"><span>72-HOUR NOTIFICATION</span><b id="out-72">—</b></div>
+<div class="metric"><span>FINAL REPORT</span><b id="out-final">TRIGGER NOT SET</b></div>
+<h3>Integrity digest</h3><div class="hash" id="out-hash"></div>
+<div class="output-links"><button type="button" class="primary-action" id="download-json">Download JSON</button><button type="button" class="secondary-action" id="print-report">Print summary</button></div>
+</div>
+<p class="status" id="status" role="status"></p>
+<p>Local-only utility. No account, server upload, automatic ENISA submission, legal opinion or continuous monitoring.</p>
+</aside>
+</div>
+</main>
+<footer><div class="wrap footer"><span>CRA REPORTING DESK · INDEPENDENT OPERATIONAL TOOLING</span><span>Not a regulator, certifier or law firm.</span></div></footer>
+<script src="assets/casework.js"></script>
+</body></html>
