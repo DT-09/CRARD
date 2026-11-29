@@ -7,6 +7,7 @@ The public site is designed to convert a real manufacturer problem into a define
 ## Repository contents
 
 - `index.html` — commercial website, preliminary scope checker, service offer and inquiry flow.
+- `casework.html` and `assets/casework.js` — browser-only Article 14 case-pack builder with event-specific milestone calculations, reviewer gates, evidence register and SHA-256 integrity digest. No case data is uploaded.
 - `assets/` — responsive visual system and browser interactions.
 - `resources/` — original disclosure, triage, notification-preparation and monthly evidence templates.
 - `tools/sbom_triage.py` — local CycloneDX JSON to OSV candidate-finding utility with CISA KEV cross-reference.
@@ -18,6 +19,14 @@ The public site is designed to convert a real manufacturer problem into a define
 ## Current pilot offer
 
 See [Article 14 Reporting Readiness Drill](docs/ARTICLE-14-READINESS-DRILL-OFFER.md) for the fixed-scope pilot specification, deliverables, acceptance criteria, delivery-hour cap, buyer qualification rules and mandatory delivery gates. The €2,400 fee is a hypothesis, not validated demand. Do not accept paid work until the qualified-reviewer, authorized-contracting, legal and data-handling gates are satisfied.
+
+## Public product
+
+- Website: https://crard.pages.dev/
+- Article 14 case-pack builder: https://crard.pages.dev/casework
+- Readiness check: https://crard.pages.dev/readiness
+
+The case-pack builder is a local-first working tool. It does not submit to ENISA, determine legal reportability, monitor continuously or provide on-call coverage.
 
 ## Run the local triage utility
 
