@@ -8,8 +8,9 @@ class SbomTests(unittest.TestCase):
     def test_cyclonedx_purl_component(self):
         p=self.write({"bomFormat":"CycloneDX","components":[{"name":"demo","version":"1.0","purl":"pkg:pypi/demo@1.0"}]})
         try:
-            _, comps=load_sbom(p)
+            _, comps, skipped=load_sbom(p)
             self.assertEqual(comps[0]["package"]["purl"],"pkg:pypi/demo@1.0")
+            self.assertEqual(skipped,0)
         finally: p.unlink()
     def test_rejects_non_cyclonedx(self):
         p=self.write({"spdxVersion":"SPDX-2.3"})
@@ -19,7 +20,8 @@ class SbomTests(unittest.TestCase):
     def test_ignores_components_without_identity(self):
         p=self.write({"bomFormat":"CycloneDX","components":[{"name":"unknown"}]})
         try:
-            _, comps=load_sbom(p)
+            _, comps, skipped=load_sbom(p)
             self.assertEqual(comps,[])
+            self.assertEqual(skipped,1)
         finally: p.unlink()
 if __name__=="__main__": unittest.main()
